@@ -1,0 +1,1 @@
+import{j as e}from"./app-0A2FPTmQ.js";const s=()=>e.jsxs("div",{className:"fixed inset-0 bg-black text-white flex flex-col items-center justify-center z-50",children:[e.jsx("img",{src:"./rotate.gif",alt:"Vui lòng xoay ngang màn hình",className:"w-32 h-32 mb-4"}),e.jsx("p",{className:"text-lg",children:"Vui lòng xoay ngang thiết bị của bạn"})]});export{s as R};
